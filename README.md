@@ -82,12 +82,7 @@ You need a Medaius account (an admin in your organization).
 3. Back in the app, check the organization and confirm.
 4. Click **Sync**. Do this whenever there is internet.
 
-**No internet at the clinic?** Send a file instead:
-1. **Cloud sync** → set an **Export passcode** (4 to 12 digits).
-2. Click **Export .zip**. Copy the file to a USB drive.
-3. On any computer with internet, double-click the `.zip` and type the passcode to open it.
-4. Sign in to Medaius → **Admin → Data Import**. Import the files in number order: `1-patients.csv`, `2-encounters.csv`, `3-notes.csv`, `4-documents.csv`. The `README.txt` inside the file explains each step.
-5. Back in the app, click **Confirm imported**. Then delete the `.zip` and the opened folder: they hold patient data.
+**No internet at the clinic?** The **Cloud sync** page can also export the records as a locked file. Contact Medaius support to get it into your account.
 
 ## 7. Updates
 
