@@ -91,6 +91,20 @@ You need a Medaius account (an admin in your organization).
 
 To check by hand: **Settings → About & updates → Check for updates**.
 
+## If something goes wrong
+
+**Mac: "Apple could not verify "Medaius Offline" is free of malware…"**
+This is normal for now. Click **Done** (not "Move to Trash"). Then open  → **System Settings → Privacy & Security**, scroll down to *"Medaius Offline" was blocked*, and click **Open Anyway**. Enter your Mac password and click **Open Anyway** again. You only do this once.
+
+**Mac: the app is very slow**
+You probably installed the Intel version on a Mac with an Apple chip. Quit the app (Cmd+Q), drag it from Applications to the Trash, then download and install the file whose name ends in **`-arm64.dmg`**. Your clinic data is kept.
+
+**Windows: "Windows protected your PC"**
+Click **More info**, then **Run anyway**.
+
+**"Could not check for updates"**
+Check that the main computer has internet, then try again later.
+
 ## Privacy
 
 Your records stay on your clinic computer. They leave only when you sync or export them to your own Medaius account.
